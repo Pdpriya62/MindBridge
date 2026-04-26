@@ -1,0 +1,1 @@
+SELECT user_id, email, role, full_name, is_active FROM users;

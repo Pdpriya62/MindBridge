@@ -1,0 +1,1 @@
+SELECT user_id, email, role, full_name, password FROM users;
